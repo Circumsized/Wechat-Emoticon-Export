@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# 继承组织级中央配置（Circumsized/coderabbit 仓库的 .coderabbit.yaml）
+inheritance: true
+
+
